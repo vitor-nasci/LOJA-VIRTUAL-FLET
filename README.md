@@ -9,10 +9,11 @@ PRINCIPAIS FUNCIONALIDADES
 4. Carrinho: controle de quantidade respeitando o estoque.
 5. Checkout: validação dos dados de entrega, escolha de pagamento,
    baixa automática de estoque e registro do pedido.
-6. Pedidos: histórico do cliente e acompanhamento por linha do tempo.
-   Administrador vê todos os pedidos, avança o status e AGORA PODE APAGAR pedidos.
-7. Administração de produtos: cadastrar, editar e remover (CRUD).
-8. Administração de usuários: cadastrar, editar e AGORA PODE EXCLUIR contas.
+6. Pagamento: Meramente ilustrativo, não há conexão bancária real.
+7. Pedidos: histórico do cliente e acompanhamento por linha do tempo.
+   Administrador vê todos os pedidos, avança o status e apaga pedidos.
+8. Administração de produtos: cadastrar, editar e remover (CRUD).
+9. Administração de usuários: cadastrar, editar e excluir contas.
 
 TECNOLOGIAS
 --------------------------
